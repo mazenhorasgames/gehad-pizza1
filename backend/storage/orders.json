@@ -1,0 +1,83 @@
+{
+  "orders": {
+    "10122026-0001": {
+      "id": "10122026-0001",
+      "status": "confirmed",
+      "statusAr": "تم تأكيد الطلب وجاري التجهيز",
+      "createdAt": "2026-12-10T02:24:11.479Z",
+      "updatedAt": "2026-12-10T02:26:06.372Z",
+      "customer": {
+        "name": "mazen ahmed",
+        "phone": "01150762926",
+        "address": "mnbnmnbv"
+      },
+      "delivery": {
+        "zoneId": "ain-shams",
+        "area": "عين شمس",
+        "estimatedMinutes": "35 - 45 دقيقة",
+        "deliveryFee": 22,
+        "coordinates": null
+      },
+      "items": [
+        {
+          "lineId": "line_1_2472",
+          "itemId": "ep-baladi-sausage",
+          "nameAr": "بيتزا سجق بلدي شرقي",
+          "svgKey": "pizza-sausage",
+          "size": "S",
+          "sizeLabelAr": "صغير (S)",
+          "basePrice": 105,
+          "quantity": 1,
+          "toppings": [],
+          "toppingsUnitTotal": 0,
+          "unitPrice": 105,
+          "lineTotal": 105,
+          "itemNotes": ""
+        },
+        {
+          "lineId": "line_2_ba38",
+          "itemId": "ep-mushroom",
+          "nameAr": "بيتزا مشروم شرقي",
+          "svgKey": "pizza-mushroom",
+          "size": "S",
+          "sizeLabelAr": "صغير (S)",
+          "basePrice": 86,
+          "quantity": 1,
+          "toppings": [
+            {
+              "id": "extra-mozzarella",
+              "nameAr": "إضافة موتزاريلا",
+              "price": 20
+            }
+          ],
+          "toppingsUnitTotal": 20,
+          "unitPrice": 106,
+          "lineTotal": 106,
+          "itemNotes": ""
+        }
+      ],
+      "notes": "",
+      "paymentMethod": "cash_on_delivery",
+      "paymentMethodAr": "الدفع عند الاستلام",
+      "pricing": {
+        "subtotal": 211,
+        "deliveryFee": 22,
+        "total": 233,
+        "currency": "EGP"
+      },
+      "editHistory": [
+        {
+          "type": "toppings_edit",
+          "at": "2026-12-10T02:25:39.052Z"
+        },
+        {
+          "type": "full_order_edit",
+          "at": "2026-12-10T02:26:06.372Z"
+        }
+      ]
+    }
+  },
+  "dailyCounters": {
+    "10122026": 1
+  }
+}
